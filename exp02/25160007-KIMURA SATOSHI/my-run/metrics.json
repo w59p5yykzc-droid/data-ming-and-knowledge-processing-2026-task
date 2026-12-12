@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "train": 5000,
+    "dev": 1000,
+    "test": 1001,
+    "dev_removed_test_overlap": 1
+  },
+  "label_order": [
+    "negative",
+    "positive"
+  ],
+  "seed": 42,
+  "epochs": 5,
+  "input_sha256": {
+    "train": "3cdccbbb10da586d993203812e9bf3eaba283ead195ed09630f506edf6ca1424",
+    "dev": "713ea0e1fda16c98d2b858c7c6c1ff4a8bac7b3f6dab5ce51e444ecdbd91ceb4",
+    "test": "415668c885236c3c445fd9d80e9a7685a8fff9a6129f76e2bab5a011175338b9",
+    "embedding": "65b0af7f8ce7a763203b8c6d3fad76d76890468a9a9978c09f3cbc9bcd8ffe06"
+  },
+  "models": {
+    "A_random": {
+      "best_dev_epoch": 5,
+      "accuracy": 0.8011987805366516,
+      "macro_f1": 0.8008139133453369,
+      "confusion_matrix": [
+        [
+          379,
+          115
+        ],
+        [
+          84,
+          423
+        ]
+      ],
+      "loss": 0.4250959809367116
+    },
+    "B_word2vec": {
+      "best_dev_epoch": 3,
+      "accuracy": 0.8441558480262756,
+      "macro_f1": 0.8436839580535889,
+      "confusion_matrix": [
+        [
+          395,
+          99
+        ],
+        [
+          57,
+          450
+        ]
+      ],
+      "loss": 0.35691240805012364
+    }
+  }
+}

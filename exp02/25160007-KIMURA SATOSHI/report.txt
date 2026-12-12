@@ -1,0 +1,39 @@
+（1）强转折词与预训练词向量优势
+"This is a great album. However, I had the same problem as another reviewer. The disc I received had very poor sound quality——you could only hear music from one side of the headphones."
+真实标签：negative
+模型A预测：positive（错误）
+模型B预测：negative（正确）
+未登录词数量（OOV）：0
+分析：测试句前半用great表达肯定，之后用However转折，后半句poor sound quality是负面评价，所以情感为负面。模型A未加载词向量，只按照前半句的great判断，误判为正面。模型B加载了实验一的词向量，可以区分great与poor的语义对立，正确判为负面。这说明预训练词向量有助于模型处理转折结构中的情感判断。
+
+（2）假否定陷阱
+"I ordered the Presto Stainless Steel Pressure Cooker, I have nothing bad to say about the product or about Amazon..."
+真实标签：positive
+模型A预测：negative（错误）
+模型B预测：negative（错误）
+未登录词数量（OOV）：4
+分析：句中的bad被前面的否定词nothing修饰，构成“没有什么不好”，但两个模型的卷积核都被bad激活，池化后放大了负面信号，把前面的否定词忽略掉了。这说明TextCNN的局部卷积在应对否定结构时容易失效。
+
+（3）强烈的愤怒与反讽
+原句："Gave this movie a try. Saw it free on TV and I STILL felt ripped off. I have probably suffered permanent brain damage from watching this atrocity."
+真实标签：negative
+模型 A 预测：positive（错误）
+模型 B 预测：positive（错误）
+未登录词数量（OOV）：3
+分析：这句话有强烈的负面词汇（ripped off,brain damage,atrocity），但是实验一是电商语料，缺乏影视评论的语境，模型未能捕捉到这些词组合起来的负面情绪。句中的free，try在电商语境下是积极信号，干扰了模型对整体极性的判断。
+
+（4）高 OOV 场景下的先验知识兜底
+原句："My name is Peter Ilsley also. I was tracing the web pages of the name and found this web site. I was astonished to find that you were selling Macro-Crystalline Glazes..."
+真实标签：negative
+模型 A 预测：positive（错误）
+模型 B 预测：negative（正确）
+未登录词数量（OOV）：11（极高）
+分析：句中出现大量低频率的专业词汇（Macro-Crystalline Glazes），OOV有11个。在局部特征大量缺失的情况下，模型A不行了；模型B也有很多词未登录，但依旧能靠astonished等已知词的先验极性提取出负面特征。这说明预训练词向量在面对生僻词汇时更具稳健性。
+
+（5）事实陈述型差评
+"I was disappointed in the video because of the foul language. When I saw it on TV the foul language must have been deleted."
+真实标签：negative
+模型 A 预测：negative（正确）
+模型 B 预测：positive（错误）
+未登录词数量（OOV）：0
+分析：开头的disappointed确定了负面基调，模型A精准捕捉。模型B判断错误，可能是因为后半句出现了TV、deleted，这些词在电商评论中经常与退款、售后处理相关，导致预训练词向量的注意力发生偏移，错误地把这条差评判成了正面的售后处理结果。
