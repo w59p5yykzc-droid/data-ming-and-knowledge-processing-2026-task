@@ -1,0 +1,21 @@
+{
+  "mode": "replay",
+  "source": {
+    "name": "paragraphs.jsonl",
+    "sha256": "a27c7671dd8dc1eb9940d2aa595db83cb243121b4961ff53bf57c74911f92ee0"
+  },
+  "gold": {
+    "name": "gold.jsonl",
+    "sha256": "fab3dfd0ba9ae70822044c9348155d58a568f6cbac508fa2d7cf247359ccfa46"
+  },
+  "paragraph_count": 16,
+  "predictions_a": {
+    "name": "predictions-a.jsonl",
+    "sha256": "15b303d8c9348133fb98dabf0466a6362b55005bffc9873217b5e324a21eff02"
+  },
+  "predictions_b": {
+    "name": "predictions-b.jsonl",
+    "sha256": "fdc4e72be33214deaa3240abf76597b9469ebd5242970cdd2c3ba5aac8f499a8"
+  },
+  "provenance": "人工模拟历史输出，离线回放；没有向模型发送请求。"
+}
