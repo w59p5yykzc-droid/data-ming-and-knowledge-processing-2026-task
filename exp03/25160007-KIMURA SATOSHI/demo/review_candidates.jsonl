@@ -1,0 +1,18 @@
+{"head": "药物甲", "relation": "抑制", "tail": "基因靶点甲", "doc_id": "demo_01", "para_id": "p01", "evidence": "", "head_type": "药物", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "药物乙", "relation": "治疗", "tail": "疾病乙", "doc_id": "demo_02", "para_id": "p01", "evidence": "", "head_type": "药物", "tail_type": "疾病", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "药物丁", "relation": "抑制", "tail": "基因靶点丁", "doc_id": "demo_04", "para_id": "p01", "evidence": "", "head_type": "药物", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "药物戊", "relation": "诱发", "tail": "疾病戊", "doc_id": "demo_05", "para_id": "p01", "evidence": "", "head_type": "药物", "tail_type": "疾病", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "基因己", "relation": "突变", "tail": "基因变体己", "doc_id": "demo_06", "para_id": "p01", "evidence": "", "head_type": "基因", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "药物辛", "relation": "抑制", "tail": "基因靶点辛", "doc_id": "demo_08", "para_id": "p01", "evidence": "", "head_type": "药物", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "药物壬", "relation": "治疗", "tail": "疾病壬", "doc_id": "demo_09", "para_id": "p01", "evidence": "", "head_type": "药物", "tail_type": "疾病", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "药物丙", "relation": "抑制", "tail": "基因靶点丙", "doc_id": "demo_03", "para_id": "p01", "evidence": "对照条件下，研究未能证实药物丙抑制基因靶点丙。", "head_type": "药物", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "药物子", "relation": "抑制", "tail": "基因靶点子", "doc_id": "demo_11", "para_id": "p01", "evidence": "药物子和基因靶点子在背景综述里同时出现。", "head_type": "药物", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["A", "B"]}
+{"head": "药物癸", "relation": "可能关联", "tail": "疾病癸", "doc_id": "demo_10", "para_id": "p01", "evidence": "", "head_type": "药物", "tail_type": "疾病", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "基因己", "relation": "突变", "tail": "基因变体己", "doc_id": "demo_06", "para_id": "p99", "evidence": "在虚构样本中，基因己发生了基因变体己。", "head_type": "基因", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["A"]}
+{"head": "药物甲", "relation": "抑制", "tail": "基因靶点甲", "doc_id": "demo_01", "para_id": "p01", "evidence": "在虚构的体外实验里，药物甲抑制了基因靶点甲。", "head_type": "药物", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["B"]}
+{"head": "药物乙", "relation": "治疗", "tail": "疾病乙", "doc_id": "demo_02", "para_id": "p01", "evidence": "教学方案中的药物乙用于治疗疾病乙。", "head_type": "药物", "tail_type": "疾病", "verification": "待核验", "prompt_versions": ["B"]}
+{"head": "药物丁", "relation": "抑制", "tail": "基因靶点丁", "doc_id": "demo_04", "para_id": "p01", "evidence": "在虚构的研究报告中，药物丁抑制了基因靶点丁。", "head_type": "药物", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["B"]}
+{"head": "药物戊", "relation": "诱发", "tail": "疾病戊", "doc_id": "demo_05", "para_id": "p01", "evidence": "在模拟随访中，药物戊诱发了疾病戊。", "head_type": "药物", "tail_type": "疾病", "verification": "待核验", "prompt_versions": ["B"]}
+{"head": "基因己", "relation": "突变", "tail": "基因变体己", "doc_id": "demo_06", "para_id": "p01", "evidence": "在虚构样本中，基因己发生了基因变体己。", "head_type": "基因", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["B"]}
+{"head": "药物辛", "relation": "抑制", "tail": "基因靶点辛", "doc_id": "demo_08", "para_id": "p01", "evidence": "虚构的体外比较显示，药物辛抑制了基因靶点辛。", "head_type": "药物", "tail_type": "基因", "verification": "待核验", "prompt_versions": ["B"]}
+{"head": "药物壬", "relation": "治疗", "tail": "疾病壬", "doc_id": "demo_09", "para_id": "p01", "evidence": "课程模拟记录中，药物壬用于治疗疾病壬。", "head_type": "药物", "tail_type": "疾病", "verification": "待核验", "prompt_versions": ["B"]}

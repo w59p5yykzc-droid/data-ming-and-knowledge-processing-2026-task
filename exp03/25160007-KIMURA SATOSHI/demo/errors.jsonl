@@ -1,0 +1,20 @@
+{"version": "A", "kind": "三元组待核对", "row": 1, "prediction": {"doc_id": "demo_01", "para_id": "p01", "head": "药物甲", "head_type": "药物", "relation": "抑制", "tail": "基因靶点甲", "tail_type": "基因", "evidence": ""}, "detail": ["缺少证据"]}
+{"version": "A", "kind": "三元组待核对", "row": 2, "prediction": {"doc_id": "demo_02", "para_id": "p01", "head": "药物乙", "head_type": "药物", "relation": "治疗", "tail": "疾病乙", "tail_type": "疾病", "evidence": ""}, "detail": ["缺少证据"]}
+{"version": "A", "kind": "三元组待核对", "row": 3, "prediction": {"doc_id": "demo_04", "para_id": "p01", "head": "药物丁", "head_type": "药物", "relation": "抑制", "tail": "基因靶点丁", "tail_type": "基因", "evidence": ""}, "detail": ["缺少证据"]}
+{"version": "A", "kind": "三元组待核对", "row": 4, "prediction": {"doc_id": "demo_05", "para_id": "p01", "head": "药物戊", "head_type": "药物", "relation": "诱发", "tail": "疾病戊", "tail_type": "疾病", "evidence": ""}, "detail": ["缺少证据"]}
+{"version": "A", "kind": "三元组待核对", "row": 5, "prediction": {"doc_id": "demo_06", "para_id": "p01", "head": "基因己", "head_type": "基因", "relation": "突变", "tail": "基因变体己", "tail_type": "基因", "evidence": ""}, "detail": ["缺少证据"]}
+{"version": "A", "kind": "三元组待核对", "row": 6, "prediction": {"doc_id": "demo_08", "para_id": "p01", "head": "药物辛", "head_type": "药物", "relation": "抑制", "tail": "基因靶点辛", "tail_type": "基因", "evidence": ""}, "detail": ["缺少证据"]}
+{"version": "A", "kind": "三元组待核对", "row": 7, "prediction": {"doc_id": "demo_09", "para_id": "p01", "head": "药物壬", "head_type": "药物", "relation": "治疗", "tail": "疾病壬", "tail_type": "疾病", "evidence": ""}, "detail": ["缺少证据"]}
+{"version": "A", "kind": "三元组待核对", "row": 8, "prediction": {"doc_id": "demo_03", "para_id": "p01", "head": "药物丙", "head_type": "药物", "relation": "抑制", "tail": "基因靶点丙", "tail_type": "基因", "evidence": "对照条件下，研究未能证实药物丙抑制基因靶点丙。"}, "detail": ["黄金集没有对应三元组"]}
+{"version": "A", "kind": "三元组待核对", "row": 9, "prediction": {"doc_id": "demo_11", "para_id": "p01", "head": "药物子", "head_type": "药物", "relation": "抑制", "tail": "基因靶点子", "tail_type": "基因", "evidence": "药物子和基因靶点子在背景综述里同时出现。"}, "detail": ["黄金集没有对应三元组"]}
+{"version": "A", "kind": "三元组待核对", "row": 10, "prediction": {"doc_id": "demo_10", "para_id": "p01", "head": "药物癸", "head_type": "药物", "relation": "可能关联", "tail": "疾病癸", "tail_type": "疾病", "evidence": ""}, "detail": ["关系不在课程字典内", "缺少证据", "黄金集没有对应三元组"]}
+{"version": "A", "kind": "多抽实体", "row": 11, "prediction": {"doc_id": "demo_06", "para_id": "p99", "head": "基因己", "head_type": "基因", "relation": "突变", "tail": "基因变体己", "tail_type": "基因", "evidence": "在虚构样本中，基因己发生了基因变体己。"}, "detail": ["demo_06", "p99", "基因变体己", "基因"]}
+{"version": "A", "kind": "多抽实体", "row": 11, "prediction": {"doc_id": "demo_06", "para_id": "p99", "head": "基因己", "head_type": "基因", "relation": "突变", "tail": "基因变体己", "tail_type": "基因", "evidence": "在虚构样本中，基因己发生了基因变体己。"}, "detail": ["demo_06", "p99", "基因己", "基因"]}
+{"version": "A", "kind": "三元组待核对", "row": 11, "prediction": {"doc_id": "demo_06", "para_id": "p99", "head": "基因己", "head_type": "基因", "relation": "突变", "tail": "基因变体己", "tail_type": "基因", "evidence": "在虚构样本中，基因己发生了基因变体己。"}, "detail": ["原文位置无效", "黄金集没有对应三元组"]}
+{"version": "A", "kind": "漏抽实体", "detail": ["demo_12", "p01", "基因靶点丑", "基因"]}
+{"version": "A", "kind": "漏抽实体", "detail": ["demo_12", "p01", "药物丑", "药物"]}
+{"version": "A", "kind": "漏抽三元组", "detail": ["demo_12", "p01", "药物丑", "抑制", "基因靶点丑"]}
+{"version": "B", "kind": "三元组待核对", "row": 8, "prediction": {"doc_id": "demo_11", "para_id": "p01", "head": "药物子", "head_type": "药物", "relation": "抑制", "tail": "基因靶点子", "tail_type": "基因", "evidence": "药物子和基因靶点子在背景综述里同时出现。"}, "detail": ["黄金集没有对应三元组"]}
+{"version": "B", "kind": "漏抽实体", "detail": ["demo_12", "p01", "基因靶点丑", "基因"]}
+{"version": "B", "kind": "漏抽实体", "detail": ["demo_12", "p01", "药物丑", "药物"]}
+{"version": "B", "kind": "漏抽三元组", "detail": ["demo_12", "p01", "药物丑", "抑制", "基因靶点丑"]}
